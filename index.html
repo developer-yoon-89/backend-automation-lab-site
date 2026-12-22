@@ -3,26 +3,67 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Backend Automation Lab</title>
-<meta name="description" content="Digital templates, checklists, and prompt packs for backend developers and freelancers.">
-<style>body{font-family:system-ui,-apple-system,Segoe UI,sans-serif;line-height:1.6;margin:0;color:#17202a;background:#f7f9fb}main{max-width:880px;margin:0 auto;padding:48px 24px}nav a{margin-right:16px}article{background:#fff;border:1px solid #d9e2ec;border-radius:12px;padding:20px;margin:16px 0}h1{line-height:1.2}.price{font-weight:700;font-size:1.1rem}footer{margin-top:40px;color:#52606d}</style>
+<title>Backend Automation Lab — Practical tools for backend builders</title>
+<meta name="description" content="Local-first audit tools, production checklists, and workflow packs for backend developers, coding-agent users, and freelancers.">
+<style>
+:root{--bg:#070a12;--panel:rgba(255,255,255,.055);--line:rgba(255,255,255,.12);--text:#f5f7fb;--muted:#a8b3c7;--mint:#62f2c6;--violet:#9b8cff;--blue:#58b7ff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:var(--text);background:radial-gradient(900px 520px at 15% -10%,rgba(88,183,255,.28),transparent 60%),radial-gradient(800px 500px at 90% 0,rgba(155,140,255,.24),transparent 55%),var(--bg)}
+a{color:inherit;text-decoration:none}.wrap{width:min(1160px,calc(100% - 40px));margin:auto}
+nav{display:flex;justify-content:space-between;align-items:center;padding:24px 0}.brand{font-weight:800;letter-spacing:-.03em}.brand span{color:var(--mint)}.links{display:flex;gap:22px;color:var(--muted);font-size:14px}.links a:hover{color:white}
+.hero{padding:84px 0 64px;display:grid;grid-template-columns:1.25fr .75fr;gap:48px;align-items:center}.eyebrow{display:inline-flex;gap:8px;align-items:center;border:1px solid var(--line);background:var(--panel);border-radius:999px;padding:7px 12px;color:var(--mint);font-size:13px;font-weight:700}.dot{width:7px;height:7px;border-radius:50%;background:var(--mint);box-shadow:0 0 18px var(--mint)}
+h1{font-size:clamp(48px,7vw,88px);line-height:.94;letter-spacing:-.065em;margin:24px 0}.grad{background:linear-gradient(90deg,var(--mint),var(--blue),var(--violet));-webkit-background-clip:text;background-clip:text;color:transparent}.lead{font-size:20px;line-height:1.65;color:var(--muted);max-width:680px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:32px}.btn{padding:14px 20px;border-radius:14px;font-weight:800;border:1px solid var(--line);background:var(--panel)}.btn.primary{background:var(--mint);color:#04120d;border-color:transparent}.btn:hover{transform:translateY(-1px)}
+.terminal{background:linear-gradient(180deg,rgba(255,255,255,.09),rgba(255,255,255,.035));border:1px solid var(--line);border-radius:24px;padding:22px;box-shadow:0 30px 80px rgba(0,0,0,.35)}.terminal-head{display:flex;gap:7px;margin-bottom:20px}.terminal-head i{width:10px;height:10px;border-radius:50%;background:#ff6b6b}.terminal-head i:nth-child(2){background:#ffd166}.terminal-head i:nth-child(3){background:var(--mint)}code{font-family:"SFMono-Regular",Consolas,monospace;font-size:14px;line-height:1.9;color:#dbe7ff}.ok{color:var(--mint)}.warn{color:#ffd166}
+section{padding:56px 0}.section-head{display:flex;justify-content:space-between;gap:24px;align-items:end;margin-bottom:24px}h2{font-size:clamp(32px,4vw,48px);letter-spacing:-.045em;margin:0}.section-head p{color:var(--muted);line-height:1.6;max-width:520px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.card{background:var(--panel);border:1px solid var(--line);border-radius:22px;padding:24px;min-height:230px;display:flex;flex-direction:column;transition:.2s}.card:hover{transform:translateY(-4px);border-color:rgba(98,242,198,.45)}.tag{color:var(--mint);font-size:12px;font-weight:800;letter-spacing:.12em;text-transform:uppercase}.card h3{font-size:22px;letter-spacing:-.03em;margin:14px 0 10px}.card p{color:var(--muted);line-height:1.6;margin:0}.price{margin-top:auto;padding-top:24px;display:flex;justify-content:space-between;align-items:center}.price strong{font-size:24px}.price span{color:var(--muted);font-size:13px}
+.feature{display:grid;grid-template-columns:1fr 1fr;gap:16px}.feature .card{min-height:190px}.feature ul{color:var(--muted);line-height:1.9;padding-left:20px}
+footer{border-top:1px solid var(--line);padding:34px 0 48px;color:var(--muted);display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}footer .links{flex-wrap:wrap}
+@media(max-width:860px){.hero,.feature{grid-template-columns:1fr}.grid{grid-template-columns:1fr 1fr}.links{display:none}}
+@media(max-width:560px){.grid{grid-template-columns:1fr}.hero{padding-top:48px}.lead{font-size:18px}}
+</style>
 </head>
 <body>
-<main>
-<nav><a href="index.html">Home</a><a href="terms.html">Terms of Service</a><a href="privacy.html">Privacy Policy</a><a href="refund.html">Refund Policy</a></nav>
-<h1>Backend Automation Lab</h1>
-<p>Backend Automation Lab creates practical digital products for backend developers and freelancers, including setup packs, production checklists, workflow templates, AI coding prompts, and business trackers. Products are delivered digitally.</p>
-<h2>Products and prices</h2>
-<article><h3>Coding Agent Harness Setup Pack</h3><p>A setup pack for organizing coding-agent workflows, project instructions, and repeatable development routines.</p><p class="price">USD 29</p></article>
-<article><h3>Freelancer Client Workflow Template Pack</h3><p>Templates for managing freelance client communication, project stages, deliverables, and follow-up.</p><p class="price">USD 19</p></article>
-<article><h3>Spring Boot Webhook and Idempotency Production Pack</h3><p>Production guidance and reusable materials for handling webhooks and idempotency in Spring Boot services.</p><p class="price">USD 15</p></article>
-<article><h3>Spring Boot Production Launch Checklist Pack</h3><p>Checklists for reviewing configuration, reliability, security, observability, and launch readiness for Spring Boot applications.</p><p class="price">USD 15</p></article>
-<article><h3>Backend AI Coding Prompt Pack 60</h3><p>A collection of 60 prompts for backend design, implementation, debugging, testing, and code review tasks.</p><p class="price">USD 12</p></article>
-<article><h3>Freelancer Income Expense Tracker</h3><p>A tracker for recording freelance income and expenses and reviewing business cash flow.</p><p class="price">USD 9</p></article>
-<p>Prices are listed in US dollars. Applicable taxes or checkout fees, if any, are shown by the checkout provider before payment.</p>
-<h2>Contact</h2>
-<p>For product, purchase, or policy questions, contact <a href="mailto:ykeuns@icloud.com">ykeuns@icloud.com</a>.</p>
-<footer><p>© 2026 Backend Automation Lab</p></footer>
-</main>
+<div class="wrap">
+<nav><a class="brand" href="./">Backend Automation <span>Lab</span></a><div class="links"><a href="#products">Products</a><a href="#principles">Principles</a><a href="terms.html">Terms</a><a href="privacy.html">Privacy</a><a href="refund.html">Refunds</a></div></nav>
+<header class="hero">
+<div>
+<div class="eyebrow"><span class="dot"></span> Local-first tools · Digital delivery</div>
+<h1>Ship backend systems with <span class="grad">less guesswork.</span></h1>
+<p class="lead">Practical audit tools, production checklists, and workflow packs for backend developers, coding-agent users, and freelancers who prefer evidence over vibes.</p>
+<div class="actions"><a class="btn primary" href="#products">Explore products</a><a class="btn" href="https://ykeuns.gumroad.com">Visit the Gumroad store</a></div>
+</div>
+<div class="terminal" aria-label="Example audit output">
+<div class="terminal-head"><i></i><i></i><i></i></div>
+<code>$ audit-agent-setup ./repo<br>
+<span class="warn">▲</span> wildcard shell permission found<br>
+<span class="warn">▲</span> MCP write scope needs review<br>
+<span class="ok">✓</span> verification commands detected<br>
+<span class="ok">✓</span> report written locally<br><br>
+No network calls. No files modified.</code>
+</div>
+</header>
+
+<section id="products">
+<div class="section-head"><h2>Products</h2><p>Focused tools and packs that solve one operational problem at a time. Prices are listed in US dollars; applicable taxes or checkout fees are shown before payment.</p></div>
+<div class="grid">
+<a class="card" href="https://ykeuns.gumroad.com/l/yugots"><span class="tag">New · Audit tool</span><h3>Coding Agent Cost &amp; Safety Audit</h3><p>Scan Claude Code, Codex, Cursor, MCP, rules, skills, and hooks for risky permissions, secret exposure, and token waste.</p><div class="price"><strong>$39</strong><span>Local CLI</span></div></a>
+<a class="card" href="https://ykeuns.gumroad.com"><span class="tag">Coding agents</span><h3>Coding Agent Harness Setup Pack</h3><p>Organize project instructions, repeatable routines, verification habits, and agent workflows.</p><div class="price"><strong>$25</strong><span>Setup pack</span></div></a>
+<a class="card" href="https://ykeuns.gumroad.com"><span class="tag">Spring Boot</span><h3>Webhook &amp; Idempotency Production Pack</h3><p>Production guidance and reusable materials for webhook handling, retries, and idempotency.</p><div class="price"><strong>$15</strong><span>Production pack</span></div></a>
+<a class="card" href="https://ykeuns.gumroad.com"><span class="tag">Spring Boot</span><h3>Production Launch Checklist Pack</h3><p>Review configuration, reliability, security, observability, and launch readiness before release.</p><div class="price"><strong>$15</strong><span>Checklist pack</span></div></a>
+<a class="card" href="https://ykeuns.gumroad.com"><span class="tag">Freelance</span><h3>Client Workflow Template Pack</h3><p>Templates for client communication, project stages, deliverables, and follow-up.</p><div class="price"><strong>$15</strong><span>Template pack</span></div></a>
+<a class="card" href="https://ykeuns.gumroad.com"><span class="tag">AI coding</span><h3>Backend AI Coding Prompt Pack 60</h3><p>Sixty prompts for backend design, implementation, debugging, testing, and code review.</p><div class="price"><strong>$12</strong><span>Prompt pack</span></div></a>
+<a class="card" href="https://ykeuns.gumroad.com"><span class="tag">Business</span><h3>Freelancer Income Expense Tracker</h3><p>Record freelance income and expenses and review business cash flow in one place.</p><div class="price"><strong>$9</strong><span>Tracker</span></div></a>
+</div>
+</section>
+
+<section id="principles">
+<div class="section-head"><h2>Built for real work</h2><p>Every product is designed to be inspected, reused, and adapted to an actual project rather than admired in a folder.</p></div>
+<div class="feature">
+<div class="card"><span class="tag">Principles</span><ul><li>Local-first where practical</li><li>Clear limits, not inflated claims</li><li>Examples tied to operational decisions</li><li>Digital delivery after purchase</li></ul></div>
+<div class="card"><span class="tag">Contact</span><h3>Questions before you buy?</h3><p>For product, purchase, or policy questions, contact <a href="mailto:ykeuns@icloud.com" style="color:var(--mint)">ykeuns@icloud.com</a>.</p></div>
+</div>
+</section>
+
+<footer><div>© Backend Automation Lab</div><div class="links"><a href="terms.html">Terms</a><a href="privacy.html">Privacy</a><a href="refund.html">Refund policy</a><a href="https://ykeuns.gumroad.com">Gumroad</a></div></footer>
+</div>
 </body>
 </html>
