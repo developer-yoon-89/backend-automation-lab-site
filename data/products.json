@@ -141,6 +141,14 @@
       "includes": ["Freelancer Income Expense Tracker ($7 on its own)", "2027 Budget & Goal Tracker ($7 on its own)"],
       "requires": "Excel 2016+ or Microsoft 365. The budget tracker also supports Google Sheets.",
       "note": "The budget tracker has Korean sheet labels and KRW amounts. Not tax advice or bookkeeping."
+    },
+    {
+      "group": "freelance", "name": "Small Business Ops Bundle", "tag": "Bundle · save $4", "kind": "2 downloads",
+      "url": "https://ykeuns.gumroad.com/l/rbwznx", "cover": "small-business-ops-bundle", "price": 15,
+      "summary": "Run client work and the money side together: ready-to-edit workflow templates plus an income and expense tracker.",
+      "includes": ["Client Workflow Template Pack ($12 on its own)", "Freelancer Income Expense Tracker ($7 on its own)"],
+      "requires": "An app that can edit text files, and Microsoft Excel or another spreadsheet app that supports .xlsx formulas.",
+      "note": "Not a contract, legal advice, accounting software, or tax advice. No bank connection or automatic import."
     }
   ]
 }
