@@ -5,6 +5,336 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Backend Automation Lab — Practical tools for backend builders</title>
 <meta name="description" content="Local-first audit tools, production checklists, and workflow packs for backend developers, coding-agent users, and freelancers.">
+<link rel="canonical" href="https://backendautomationlab.com/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Backend Automation Lab">
+<meta property="og:title" content="Backend Automation Lab — Practical tools for backend builders">
+<meta property="og:description" content="Local-first audit tools, production checklists, and workflow packs for backend developers, coding-agent users, and freelancers.">
+<meta property="og:url" content="https://backendautomationlab.com/">
+<meta property="og:image" content="https://backendautomationlab.com/covers/coding-agent-audit-tool.png">
+<meta name="twitter:card" content="summary">
+<!-- json-ld:start -->
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "ItemList",
+ "name": "Backend Automation Lab products",
+ "itemListElement": [
+  {
+   "@type": "ListItem",
+   "position": 1,
+   "item": {
+    "@type": "Product",
+    "name": "ctxslim Free",
+    "description": "See how much your coding agent loads before every session. An offline scan returns a 0–100 waste score and aggregate totals.",
+    "image": "https://backendautomationlab.com/covers/ctxslim-free.png",
+    "url": "https://ykeuns.gumroad.com/l/ctxslim-free",
+    "offers": {
+     "@type": "Offer",
+     "url": "https://ykeuns.gumroad.com/l/ctxslim-free",
+     "priceCurrency": "USD",
+     "price": 0,
+     "availability": "https://schema.org/InStock"
+    },
+    "brand": {
+     "@type": "Brand",
+     "name": "Backend Automation Lab"
+    }
+   }
+  },
+  {
+   "@type": "ListItem",
+   "position": 2,
+   "item": {
+    "@type": "Product",
+    "name": "ctxslim Solo",
+    "description": "Find the instruction files that waste context, with file-and-line evidence, and get a git-ready patch that splits them.",
+    "image": "https://backendautomationlab.com/covers/ctxslim-solo.png",
+    "url": "https://ykeuns.gumroad.com/l/ctxslim-solo",
+    "offers": {
+     "@type": "Offer",
+     "url": "https://ykeuns.gumroad.com/l/ctxslim-solo",
+     "priceCurrency": "USD",
+     "price": 15,
+     "availability": "https://schema.org/InStock"
+    },
+    "brand": {
+     "@type": "Brand",
+     "name": "Backend Automation Lab"
+    }
+   }
+  },
+  {
+   "@type": "ListItem",
+   "position": 3,
+   "item": {
+    "@type": "Product",
+    "name": "ctxslim Team",
+    "description": "Everything in Solo, plus a CI gate that fails the build when a repository goes over your shared context budget.",
+    "image": "https://backendautomationlab.com/covers/ctxslim-team.png",
+    "url": "https://ykeuns.gumroad.com/l/ctxslim-team",
+    "offers": {
+     "@type": "Offer",
+     "url": "https://ykeuns.gumroad.com/l/ctxslim-team",
+     "priceCurrency": "USD",
+     "price": 39,
+     "availability": "https://schema.org/InStock"
+    },
+    "brand": {
+     "@type": "Brand",
+     "name": "Backend Automation Lab"
+    }
+   }
+  },
+  {
+   "@type": "ListItem",
+   "position": 4,
+   "item": {
+    "@type": "Product",
+    "name": "Coding Agent Cost & Safety Audit",
+    "description": "Scan Claude Code, Codex, Cursor, and MCP configuration for risky permissions, exposed secrets, and token waste.",
+    "image": "https://backendautomationlab.com/covers/coding-agent-audit-tool.png",
+    "url": "https://ykeuns.gumroad.com/l/yugots",
+    "offers": {
+     "@type": "Offer",
+     "url": "https://ykeuns.gumroad.com/l/yugots",
+     "priceCurrency": "USD",
+     "price": 29,
+     "availability": "https://schema.org/InStock"
+    },
+    "brand": {
+     "@type": "Brand",
+     "name": "Backend Automation Lab"
+    }
+   }
+  },
+  {
+   "@type": "ListItem",
+   "position": 5,
+   "item": {
+    "@type": "Product",
+    "name": "Coding Agent Harness Setup Pack",
+    "description": "A documented starting point for repeatable agent work: rules, agents, skills, hooks, and MCP notes to copy and adapt.",
+    "image": "https://backendautomationlab.com/covers/coding-agent-harness.png",
+    "url": "https://ykeuns.gumroad.com/l/paolql",
+    "offers": {
+     "@type": "Offer",
+     "url": "https://ykeuns.gumroad.com/l/paolql",
+     "priceCurrency": "USD",
+     "price": 15,
+     "availability": "https://schema.org/InStock"
+    },
+    "brand": {
+     "@type": "Brand",
+     "name": "Backend Automation Lab"
+    }
+   }
+  },
+  {
+   "@type": "ListItem",
+   "position": 6,
+   "item": {
+    "@type": "Product",
+    "name": "Backend AI Coding Prompt Pack 60",
+    "description": "Sixty structured prompts for backend planning, review, testing, debugging, and security work in Java and Spring Boot.",
+    "image": "https://backendautomationlab.com/covers/ai-coding-prompt-pack-60.png",
+    "url": "https://ykeuns.gumroad.com/l/ivyewj",
+    "offers": {
+     "@type": "Offer",
+     "url": "https://ykeuns.gumroad.com/l/ivyewj",
+     "priceCurrency": "USD",
+     "price": 9,
+     "availability": "https://schema.org/InStock"
+    },
+    "brand": {
+     "@type": "Brand",
+     "name": "Backend Automation Lab"
+    }
+   }
+  },
+  {
+   "@type": "ListItem",
+   "position": 7,
+   "item": {
+    "@type": "Product",
+    "name": "Webhook & Idempotency Production Pack",
+    "description": "Handle duplicate, retried, and out-of-order payment or order webhooks without designing every check from scratch.",
+    "image": "https://backendautomationlab.com/covers/spring-boot-webhook-idempotency.png",
+    "url": "https://ykeuns.gumroad.com/l/isrouk",
+    "offers": {
+     "@type": "Offer",
+     "url": "https://ykeuns.gumroad.com/l/isrouk",
+     "priceCurrency": "USD",
+     "price": 12,
+     "availability": "https://schema.org/InStock"
+    },
+    "brand": {
+     "@type": "Brand",
+     "name": "Backend Automation Lab"
+    }
+   }
+  },
+  {
+   "@type": "ListItem",
+   "position": 8,
+   "item": {
+    "@type": "Product",
+    "name": "Production Launch Checklist Pack",
+    "description": "Work through security, database, observability, and rollback checks before a Spring Boot API's first production release.",
+    "image": "https://backendautomationlab.com/covers/spring-boot-launch-checklist.png",
+    "url": "https://ykeuns.gumroad.com/l/xchqji",
+    "offers": {
+     "@type": "Offer",
+     "url": "https://ykeuns.gumroad.com/l/xchqji",
+     "priceCurrency": "USD",
+     "price": 12,
+     "availability": "https://schema.org/InStock"
+    },
+    "brand": {
+     "@type": "Brand",
+     "name": "Backend Automation Lab"
+    }
+   }
+  },
+  {
+   "@type": "ListItem",
+   "position": 9,
+   "item": {
+    "@type": "Product",
+    "name": "Spring Batch Recovery Kit — Free Sample",
+    "description": "Diagnose a failed or stuck Spring Batch job during an incident, before you change any job state.",
+    "image": "https://backendautomationlab.com/covers/spring-batch-recovery-sample.png",
+    "url": "https://ykeuns.gumroad.com/l/spring-batch-recovery-kit-free-sample",
+    "offers": {
+     "@type": "Offer",
+     "url": "https://ykeuns.gumroad.com/l/spring-batch-recovery-kit-free-sample",
+     "priceCurrency": "USD",
+     "price": 0,
+     "availability": "https://schema.org/InStock"
+    },
+    "brand": {
+     "@type": "Brand",
+     "name": "Backend Automation Lab"
+    }
+   }
+  },
+  {
+   "@type": "ListItem",
+   "position": 10,
+   "item": {
+    "@type": "Product",
+    "name": "RAG Regression Evaluator — Free Sample",
+    "description": "Compare retrieval quality before and after a change, and see which questions got worse.",
+    "image": "https://backendautomationlab.com/covers/rag-regression-sample.png",
+    "url": "https://ykeuns.gumroad.com/l/rag-regression-evaluator-free-sample",
+    "offers": {
+     "@type": "Offer",
+     "url": "https://ykeuns.gumroad.com/l/rag-regression-evaluator-free-sample",
+     "priceCurrency": "USD",
+     "price": 0,
+     "availability": "https://schema.org/InStock"
+    },
+    "brand": {
+     "@type": "Brand",
+     "name": "Backend Automation Lab"
+    }
+   }
+  },
+  {
+   "@type": "ListItem",
+   "position": 11,
+   "item": {
+    "@type": "Service",
+    "name": "Spring Boot Upgrade Diagnosis",
+    "description": "Know what blocks your Spring Boot upgrade, how hard it is, and what it should cost before you commit to the migration.",
+    "image": "https://backendautomationlab.com/covers/spring-boot-upgrade-diagnosis.png",
+    "url": "https://contra.com/s/YZYNZUYW-spring-boot-upgrade-diagnosis-and-fixed-price-migration-pr?r=backendautomationlab",
+    "offers": {
+     "@type": "Offer",
+     "url": "https://contra.com/s/YZYNZUYW-spring-boot-upgrade-diagnosis-and-fixed-price-migration-pr?r=backendautomationlab",
+     "priceCurrency": "USD",
+     "priceSpecification": {
+      "@type": "PriceSpecification",
+      "minPrice": 150,
+      "priceCurrency": "USD"
+     }
+    },
+    "provider": {
+     "@type": "Organization",
+     "name": "Backend Automation Lab"
+    }
+   }
+  },
+  {
+   "@type": "ListItem",
+   "position": 12,
+   "item": {
+    "@type": "Product",
+    "name": "Client Workflow Template Pack",
+    "description": "Ready-to-edit messages and documents for freelance developers, from first proposal to final payment.",
+    "image": "https://backendautomationlab.com/covers/client-workflow-templates.png",
+    "url": "https://ykeuns.gumroad.com/l/grjokm",
+    "offers": {
+     "@type": "Offer",
+     "url": "https://ykeuns.gumroad.com/l/grjokm",
+     "priceCurrency": "USD",
+     "price": 12,
+     "availability": "https://schema.org/InStock"
+    },
+    "brand": {
+     "@type": "Brand",
+     "name": "Backend Automation Lab"
+    }
+   }
+  },
+  {
+   "@type": "ListItem",
+   "position": 13,
+   "item": {
+    "@type": "Product",
+    "name": "Freelancer Income Expense Tracker",
+    "description": "Log freelance income and expenses in one workbook and let the totals fill in automatically.",
+    "image": "https://backendautomationlab.com/covers/freelancer-auto-ledger.png",
+    "url": "https://ykeuns.gumroad.com/l/yjrwn",
+    "offers": {
+     "@type": "Offer",
+     "url": "https://ykeuns.gumroad.com/l/yjrwn",
+     "priceCurrency": "USD",
+     "price": 7,
+     "availability": "https://schema.org/InStock"
+    },
+    "brand": {
+     "@type": "Brand",
+     "name": "Backend Automation Lab"
+    }
+   }
+  },
+  {
+   "@type": "ListItem",
+   "position": 14,
+   "item": {
+    "@type": "Product",
+    "name": "2027 Budget & Goal Tracker",
+    "description": "Add one row per transaction and the dashboard updates income, spending, category budgets, and savings goals.",
+    "image": "https://backendautomationlab.com/covers/budget-goal-tracker-2027.png",
+    "url": "https://ykeuns.gumroad.com/l/2027-budget-goal-tracker",
+    "offers": {
+     "@type": "Offer",
+     "url": "https://ykeuns.gumroad.com/l/2027-budget-goal-tracker",
+     "priceCurrency": "USD",
+     "price": 7,
+     "availability": "https://schema.org/InStock"
+    },
+    "brand": {
+     "@type": "Brand",
+     "name": "Backend Automation Lab"
+    }
+   }
+  }
+ ]
+}
+</script>
+<!-- json-ld:end -->
 <style>
 :root{--bg:#070a12;--panel:rgba(255,255,255,.055);--line:rgba(255,255,255,.12);--text:#f5f7fb;--muted:#a8b3c7;--mint:#62f2c6;--violet:#9b8cff;--blue:#58b7ff}
 *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:var(--text);background:radial-gradient(900px 520px at 15% -10%,rgba(88,183,255,.28),transparent 60%),radial-gradient(800px 500px at 90% 0,rgba(155,140,255,.24),transparent 55%),var(--bg)}
@@ -15,6 +345,9 @@ h1{font-size:clamp(48px,7vw,88px);line-height:.94;letter-spacing:-.065em;margin:
 .terminal{background:linear-gradient(180deg,rgba(255,255,255,.09),rgba(255,255,255,.035));border:1px solid var(--line);border-radius:24px;padding:22px;box-shadow:0 30px 80px rgba(0,0,0,.35)}.terminal-head{display:flex;gap:7px;margin-bottom:20px}.terminal-head i{width:10px;height:10px;border-radius:50%;background:#ff6b6b}.terminal-head i:nth-child(2){background:#ffd166}.terminal-head i:nth-child(3){background:var(--mint)}code{font-family:"SFMono-Regular",Consolas,monospace;font-size:14px;line-height:1.9;color:#dbe7ff}.ok{color:var(--mint)}.warn{color:#ffd166}
 section{padding:56px 0}.section-head{display:flex;justify-content:space-between;gap:24px;align-items:end;margin-bottom:24px}h2{font-size:clamp(32px,4vw,48px);letter-spacing:-.045em;margin:0}.section-head p{color:var(--muted);line-height:1.6;max-width:520px}
 .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.card{background:var(--panel);border:1px solid var(--line);border-radius:22px;padding:24px;min-height:230px;display:flex;flex-direction:column;transition:.2s}.card:hover{transform:translateY(-4px);border-color:rgba(98,242,198,.45)}.tag{color:var(--mint);font-size:12px;font-weight:800;letter-spacing:.12em;text-transform:uppercase}.card h3{font-size:22px;letter-spacing:-.03em;margin:14px 0 10px}.card p{color:var(--muted);line-height:1.6;margin:0}.price{margin-top:auto;padding-top:24px;display:flex;justify-content:space-between;align-items:center}.price strong{font-size:24px}.price span{color:var(--muted);font-size:13px}
+.group{font-size:22px;letter-spacing:-.03em;margin:44px 0 16px}.section-head+.group{margin-top:0}
+.product img{display:block;width:100%;height:auto;border-radius:14px;margin-bottom:20px}.product .includes{color:var(--muted);font-size:14px;line-height:1.55;margin:16px 0;padding-left:18px}.product details{font-size:14px;margin-bottom:4px}.product summary{cursor:pointer;color:var(--text);font-weight:700}.product details p{margin-top:10px}.product details b{color:var(--text)}.product .price strong,.product .price span{display:block}.product .price .btn{padding:11px 16px;font-size:14px;white-space:nowrap}.product .price .vh,.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}.product{position:relative}
+a:focus-visible,summary:focus-visible{outline:2px solid var(--mint);outline-offset:3px;border-radius:6px}
 .feature{display:grid;grid-template-columns:1fr 1fr;gap:16px}.feature .card{min-height:190px}.feature ul{color:var(--muted);line-height:1.9;padding-left:20px}
 footer{border-top:1px solid var(--line);padding:34px 0 48px;color:var(--muted);display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}footer .links{flex-wrap:wrap}
 @media(max-width:860px){.hero,.feature{grid-template-columns:1fr}.grid{grid-template-columns:1fr 1fr}.links{display:none}}
@@ -44,22 +377,115 @@ No network calls. No files modified.</code>
 
 <section id="products">
 <div class="section-head"><h2>Products</h2><p>Focused tools and packs that solve one operational problem at a time. Prices are listed in US dollars; applicable taxes or checkout fees are shown before payment.</p></div>
+<!-- products:start -->
+<h3 class="group" id="coding-agents">Coding-agent tools</h3>
 <div class="grid">
-<a class="card" href="https://ykeuns.gumroad.com/l/ctxslim-free"><span class="tag">Free · ctxslim</span><h3>ctxslim Free</h3><p>Offline scan of your coding-agent setup that reports a context-waste score and aggregate counts. No file names or fix directions leave your machine.</p><div class="price"><strong>$0+</strong><span>Free sample</span></div></a>
-<a class="card" href="https://ykeuns.gumroad.com/l/ctxslim-solo"><span class="tag">ctxslim</span><h3>ctxslim Solo</h3><p>Full local diagnosis of instruction files and MCP configuration for one developer, with the detailed report the free scan withholds.</p><div class="price"><strong>$15</strong><span>Local CLI</span></div></a>
-<a class="card" href="https://ykeuns.gumroad.com/l/ctxslim-team"><span class="tag">ctxslim</span><h3>ctxslim Team</h3><p>The full ctxslim diagnosis licensed for a team of up to ten developers.</p><div class="price"><strong>$39</strong><span>Team license</span></div></a>
-<a class="card" href="https://ykeuns.gumroad.com/l/yugots"><span class="tag">New · Audit tool</span><h3>Coding Agent Cost &amp; Safety Audit</h3><p>Scan Claude Code, Codex, Cursor, MCP, rules, skills, and hooks for risky permissions, secret exposure, and token waste.</p><div class="price"><strong>$29</strong><span>Local CLI</span></div></a>
-<a class="card" href="https://ykeuns.gumroad.com/l/paolql"><span class="tag">Coding agents</span><h3>Coding Agent Harness Setup Pack</h3><p>Organize project instructions, repeatable routines, verification habits, and agent workflows.</p><div class="price"><strong>$15</strong><span>Setup pack</span></div></a>
-<a class="card" href="https://ykeuns.gumroad.com/l/isrouk"><span class="tag">Spring Boot</span><h3>Webhook &amp; Idempotency Production Pack</h3><p>Production guidance and reusable materials for webhook handling, retries, and idempotency.</p><div class="price"><strong>$12</strong><span>Production pack</span></div></a>
-<a class="card" href="https://ykeuns.gumroad.com/l/xchqji"><span class="tag">Spring Boot</span><h3>Production Launch Checklist Pack</h3><p>Review configuration, reliability, security, observability, and launch readiness before release.</p><div class="price"><strong>$12</strong><span>Checklist pack</span></div></a>
-<a class="card" href="https://ykeuns.gumroad.com/l/grjokm"><span class="tag">Freelance</span><h3>Client Workflow Template Pack</h3><p>Templates for client communication, project stages, deliverables, and follow-up.</p><div class="price"><strong>$12</strong><span>Template pack</span></div></a>
-<a class="card" href="https://ykeuns.gumroad.com/l/ivyewj"><span class="tag">AI coding</span><h3>Backend AI Coding Prompt Pack 60</h3><p>Sixty prompts for backend design, implementation, debugging, testing, and code review.</p><div class="price"><strong>$9</strong><span>Prompt pack</span></div></a>
-<a class="card" href="https://ykeuns.gumroad.com/l/yjrwn"><span class="tag">Business</span><h3>Freelancer Income Expense Tracker</h3><p>Record freelance income and expenses and review business cash flow in one place.</p><div class="price"><strong>$7</strong><span>Tracker</span></div></a>
-<a class="card" href="https://ykeuns.gumroad.com/l/2027-budget-goal-tracker"><span class="tag">Business</span><h3>2027 Budget &amp; Goal Tracker</h3><p>Six-sheet Excel and Google Sheets template: log one row per transaction and the dashboard updates income, spending, category budgets, and savings goals. Korean labels, KRW formatting.</p><div class="price"><strong>$7</strong><span>Template</span></div></a>
-<a class="card" href="https://ykeuns.gumroad.com/l/spring-batch-recovery-kit-free-sample"><span class="tag">Free sample</span><h3>Spring Batch Recovery Kit — Free Sample</h3><p>A working sample of batch failure recovery checks: restart, skip, retry, and stuck-state handling.</p><div class="price"><strong>$0+</strong><span>Free sample</span></div></a>
-<a class="card" href="https://ykeuns.gumroad.com/l/rag-regression-evaluator-free-sample"><span class="tag">Free sample</span><h3>RAG Regression Evaluator — Free Sample</h3><p>A working sample that scores RAG answer regressions locally before you deploy a prompt or index change.</p><div class="price"><strong>$0+</strong><span>Free sample</span></div></a>
-<a class="card" href="https://contra.com/s/YZYNZUYW-spring-boot-upgrade-diagnosis-and-fixed-price-migration-pr?r=backendautomationlab"><span class="tag">Service</span><h3>Spring Boot Upgrade Diagnosis</h3><p>A fixed-scope diagnosis of your Spring Boot upgrade path and migration risks, with a written report before you commit to the migration.</p><div class="price"><strong>From $150</strong><span>Diagnosis service</span></div></a>
+<article class="card product">
+<img src="covers/thumbs/ctxslim-free.webp" width="640" height="640" loading="lazy" alt="">
+<span class="tag">Free · ctxslim</span><h3>ctxslim Free</h3><p>See how much your coding agent loads before every session. An offline scan returns a 0–100 waste score and aggregate totals.</p>
+<ul class="includes"><li>Always-loaded instruction token count</li><li>MCP schema overhead estimate</li><li>Counts of duplicated, over-long, and conflicting rules</li></ul>
+<details><summary>Requirements and limits<span class="vh"> for ctxslim Free</span></summary><p><b>You need:</b> Node 18+. No npm dependencies, API key, or network calls.</p><p><b>Good to know:</b> Aggregate results only. File-and-line findings and the patch are in Solo and Team. Token counts are estimates.</p></details>
+<div class="price"><div><strong>$0+</strong><span>Free scanner</span></div><a class="btn buy" href="https://ykeuns.gumroad.com/l/ctxslim-free">Get it free<span class="vh">: ctxslim Free</span></a></div>
+</article>
+<article class="card product">
+<img src="covers/thumbs/ctxslim-solo.webp" width="640" height="640" loading="lazy" alt="">
+<span class="tag">ctxslim · 1 developer</span><h3>ctxslim Solo</h3><p>Find the instruction files that waste context, with file-and-line evidence, and get a git-ready patch that splits them.</p>
+<ul class="includes"><li>scan, patch, and report commands</li><li>Before/After HTML report</li><li>Lean CLAUDE.md starter and docs/rules templates</li><li>Updates within 0.x</li></ul>
+<details><summary>Requirements and limits<span class="vh"> for ctxslim Solo</span></summary><p><b>You need:</b> Node 18+. Reads CLAUDE.md, AGENTS.md, Cursor rules, Copilot instructions, and MCP configuration.</p><p><b>Good to know:</b> One developer, unlimited local repositories. Dry run by default. Does not edit .mcp.json.</p></details>
+<div class="price"><div><strong>$15</strong><span>Local CLI</span></div><a class="btn buy" href="https://ykeuns.gumroad.com/l/ctxslim-solo">View product<span class="vh">: ctxslim Solo</span></a></div>
+</article>
+<article class="card product">
+<img src="covers/thumbs/ctxslim-team.webp" width="640" height="640" loading="lazy" alt="">
+<span class="tag">ctxslim · up to 10 developers</span><h3>ctxslim Team</h3><p>Everything in Solo, plus a CI gate that fails the build when a repository goes over your shared context budget.</p>
+<ul class="includes"><li>Everything in ctxslim Solo</li><li>CI gate recipe using --fail-over</li><li>Shared budget and pricing presets</li><li>Org-wide audit script example</li></ul>
+<details><summary>Requirements and limits<span class="vh"> for ctxslim Team</span></summary><p><b>You need:</b> Node 18+. Runs offline with no telemetry.</p><p><b>Good to know:</b> One-time license for up to 10 developers. A local CLI, not a hosted dashboard.</p></details>
+<div class="price"><div><strong>$39</strong><span>Team license</span></div><a class="btn buy" href="https://ykeuns.gumroad.com/l/ctxslim-team">View product<span class="vh">: ctxslim Team</span></a></div>
+</article>
+<article class="card product">
+<img src="covers/thumbs/coding-agent-audit-tool.webp" width="640" height="640" loading="lazy" alt="">
+<span class="tag">Audit tool</span><h3>Coding Agent Cost &amp; Safety Audit</h3><p>Scan Claude Code, Codex, Cursor, and MCP configuration for risky permissions, exposed secrets, and token waste.</p>
+<ul class="includes"><li>Python command-line scanner</li><li>Rule documentation and MCP permission checklist</li><li>Risky sample repository with sample reports</li><li>English and Korean README</li></ul>
+<details><summary>Requirements and limits<span class="vh"> for Coding Agent Cost &amp; Safety Audit</span></summary><p><b>You need:</b> Python 3.10+. No third-party packages or network calls.</p><p><b>Good to know:</b> Static pattern scanner; it cannot catch every secret and does not replace a security review. Never modifies scanned files.</p></details>
+<div class="price"><div><strong>$29</strong><span>Local CLI</span></div><a class="btn buy" href="https://ykeuns.gumroad.com/l/yugots">View product<span class="vh">: Coding Agent Cost &amp; Safety Audit</span></a></div>
+</article>
+<article class="card product">
+<img src="covers/thumbs/coding-agent-harness.webp" width="640" height="640" loading="lazy" alt="">
+<span class="tag">Setup pack</span><h3>Coding Agent Harness Setup Pack</h3><p>A documented starting point for repeatable agent work: rules, agents, skills, hooks, and MCP notes to copy and adapt.</p>
+<ul class="includes"><li>7 coding rules</li><li>5 agent definitions and 10 skills</li><li>Hook templates and configuration examples</li><li>Installation guide, with a Korean guide</li></ul>
+<details><summary>Requirements and limits<span class="vh"> for Coding Agent Harness Setup Pack</span></summary><p><b>You need:</b> Your own Claude Code or Codex access. Cursor needs adapted file names and hook formats.</p><p><b>Good to know:</b> Templates you apply yourself, not a hosted service or a finished MCP/RAG system.</p></details>
+<div class="price"><div><strong>$15</strong><span>ZIP download</span></div><a class="btn buy" href="https://ykeuns.gumroad.com/l/paolql">View product<span class="vh">: Coding Agent Harness Setup Pack</span></a></div>
+</article>
+<article class="card product">
+<img src="covers/thumbs/ai-coding-prompt-pack-60.webp" width="640" height="640" loading="lazy" alt="">
+<span class="tag">Prompt pack</span><h3>Backend AI Coding Prompt Pack 60</h3><p>Sixty structured prompts for backend planning, review, testing, debugging, and security work in Java and Spring Boot.</p>
+<ul class="includes"><li>60 editable prompts grouped by backend task</li><li>One consistent structure to paste into your tool</li></ul>
+<details><summary>Requirements and limits<span class="vh"> for Backend AI Coding Prompt Pack 60</span></summary><p><b>You need:</b> Any AI coding assistant that accepts text prompts. No AI subscription or API key is included.</p><p><b>Good to know:</b> Prompts do not guarantee correct code; review and test every change.</p></details>
+<div class="price"><div><strong>$9</strong><span>ZIP download</span></div><a class="btn buy" href="https://ykeuns.gumroad.com/l/ivyewj">View product<span class="vh">: Backend AI Coding Prompt Pack 60</span></a></div>
+</article>
 </div>
+<h3 class="group" id="backend">Spring Boot &amp; backend</h3>
+<div class="grid">
+<article class="card product">
+<img src="covers/thumbs/spring-boot-webhook-idempotency.webp" width="640" height="640" loading="lazy" alt="">
+<span class="tag">Spring Boot</span><h3>Webhook &amp; Idempotency Production Pack</h3><p>Handle duplicate, retried, and out-of-order payment or order webhooks without designing every check from scratch.</p>
+<ul class="includes"><li>Receiving and signature verification checklists</li><li>Event and idempotency-key schema examples</li><li>Adaptable code snippets</li><li>12-case test matrix and operations runbook</li></ul>
+<details><summary>Requirements and limits<span class="vh"> for Webhook &amp; Idempotency Production Pack</span></summary><p><b>You need:</b> A Spring Boot service and a relational database. Schema examples target PostgreSQL with JPA.</p><p><b>Good to know:</b> Reference pack, not a runnable project. Does not guarantee exactly-once processing.</p></details>
+<div class="price"><div><strong>$12</strong><span>ZIP download</span></div><a class="btn buy" href="https://ykeuns.gumroad.com/l/isrouk">View product<span class="vh">: Webhook &amp; Idempotency Production Pack</span></a></div>
+</article>
+<article class="card product">
+<img src="covers/thumbs/spring-boot-launch-checklist.webp" width="640" height="640" loading="lazy" alt="">
+<span class="tag">Spring Boot</span><h3>Production Launch Checklist Pack</h3><p>Work through security, database, observability, and rollback checks before a Spring Boot API&#x27;s first production release.</p>
+<ul class="includes"><li>Security, database, and observability checklists</li><li>Deployment, rollback, and incident checklists</li><li>ADR, release plan, and runbook templates</li></ul>
+<details><summary>Requirements and limits<span class="vh"> for Production Launch Checklist Pack</span></summary><p><b>You need:</b> A Spring Boot service. Many items also apply to other backends with adaptation.</p><p><b>Good to know:</b> Self-service checklists, not a security audit, penetration test, or code review.</p></details>
+<div class="price"><div><strong>$12</strong><span>ZIP download</span></div><a class="btn buy" href="https://ykeuns.gumroad.com/l/xchqji">View product<span class="vh">: Production Launch Checklist Pack</span></a></div>
+</article>
+<article class="card product">
+<img src="covers/thumbs/spring-batch-recovery-sample.webp" width="640" height="640" loading="lazy" alt="">
+<span class="tag">Free sample</span><h3>Spring Batch Recovery Kit — Free Sample</h3><p>Diagnose a failed or stuck Spring Batch job during an incident, before you change any job state.</p>
+<ul class="includes"><li>Eight read-only diagnostic SQL queries</li><li>Decision table for failed job states</li><li>Immediate action sequence and safe correction order</li></ul>
+<details><summary>Requirements and limits<span class="vh"> for Spring Batch Recovery Kit — Free Sample</span></summary><p><b>You need:</b> Access to your Spring Batch job data. You run the queries yourself.</p><p><b>Good to know:</b> Self-service sample; it does not include a review of your system.</p></details>
+<div class="price"><div><strong>$0+</strong><span>ZIP download</span></div><a class="btn buy" href="https://ykeuns.gumroad.com/l/spring-batch-recovery-kit-free-sample">Get it free<span class="vh">: Spring Batch Recovery Kit — Free Sample</span></a></div>
+</article>
+<article class="card product">
+<img src="covers/thumbs/rag-regression-sample.webp" width="640" height="640" loading="lazy" alt="">
+<span class="tag">Free sample</span><h3>RAG Regression Evaluator — Free Sample</h3><p>Compare retrieval quality before and after a change, and see which questions got worse.</p>
+<ul class="includes"><li>Evaluator workflow for up to 50 of your questions</li><li>Sample retrieval metrics and before/after comparison</li><li>Failing-question list and sample report</li></ul>
+<details><summary>Requirements and limits<span class="vh"> for RAG Regression Evaluator — Free Sample</span></summary><p><b>You need:</b> Your own RAG or retrieval system, or its outputs. No AI subscription or API key is included.</p><p><b>Good to know:</b> Sample results do not predict results on your data.</p></details>
+<div class="price"><div><strong>$0+</strong><span>ZIP download</span></div><a class="btn buy" href="https://ykeuns.gumroad.com/l/rag-regression-evaluator-free-sample">Get it free<span class="vh">: RAG Regression Evaluator — Free Sample</span></a></div>
+</article>
+<article class="card product">
+<img src="covers/thumbs/spring-boot-upgrade-diagnosis.webp" width="640" height="640" loading="lazy" alt="">
+<span class="tag">Service</span><h3>Spring Boot Upgrade Diagnosis</h3><p>Know what blocks your Spring Boot upgrade, how hard it is, and what it should cost before you commit to the migration.</p>
+<ul class="includes"><li>Current and target version comparison</li><li>Blocker counts by category</li><li>Difficulty, suitability, and recommended price range</li></ul>
+<details><summary>Requirements and limits<span class="vh"> for Spring Boot Upgrade Diagnosis</span></summary><p><b>You need:</b> Booked through Contra. Diagnosis starts at $150; an implementation pull request starts at $700.</p><p><b>Good to know:</b> Excludes production access, deployment, incident response, and on-call work.</p></details>
+<div class="price"><div><strong>From $150</strong><span>1-week service</span></div><a class="btn buy" href="https://contra.com/s/YZYNZUYW-spring-boot-upgrade-diagnosis-and-fixed-price-migration-pr?r=backendautomationlab">View service<span class="vh">: Spring Boot Upgrade Diagnosis</span></a></div>
+</article>
+</div>
+<h3 class="group" id="freelance">Freelance &amp; finance</h3>
+<div class="grid">
+<article class="card product">
+<img src="covers/thumbs/client-workflow-templates.webp" width="640" height="640" loading="lazy" alt="">
+<span class="tag">Freelance</span><h3>Client Workflow Template Pack</h3><p>Ready-to-edit messages and documents for freelance developers, from first proposal to final payment.</p>
+<ul class="includes"><li>Proposal and scope templates</li><li>Status update and change request templates</li><li>Delivery and payment follow-up templates</li><li>Checklists for each project stage</li></ul>
+<details><summary>Requirements and limits<span class="vh"> for Client Workflow Template Pack</span></summary><p><b>You need:</b> An app that can edit text files.</p><p><b>Good to know:</b> Not a contract or legal advice. Review terms for your country and situation.</p></details>
+<div class="price"><div><strong>$12</strong><span>ZIP download</span></div><a class="btn buy" href="https://ykeuns.gumroad.com/l/grjokm">View product<span class="vh">: Client Workflow Template Pack</span></a></div>
+</article>
+<article class="card product">
+<img src="covers/thumbs/freelancer-auto-ledger.webp" width="640" height="640" loading="lazy" alt="">
+<span class="tag">Freelance</span><h3>Freelancer Income Expense Tracker</h3><p>Log freelance income and expenses in one workbook and let the totals fill in automatically.</p>
+<ul class="includes"><li>Blank six-sheet workbook</li><li>Sample workbook</li><li>README and license</li></ul>
+<details><summary>Requirements and limits<span class="vh"> for Freelancer Income Expense Tracker</span></summary><p><b>You need:</b> Microsoft Excel, or another spreadsheet app that supports .xlsx formulas.</p><p><b>Good to know:</b> Not accounting software or tax advice. No bank connection or automatic import.</p></details>
+<div class="price"><div><strong>$7</strong><span>Excel workbook</span></div><a class="btn buy" href="https://ykeuns.gumroad.com/l/yjrwn">View product<span class="vh">: Freelancer Income Expense Tracker</span></a></div>
+</article>
+<article class="card product">
+<img src="covers/thumbs/budget-goal-tracker-2027.webp" width="640" height="640" loading="lazy" alt="">
+<span class="tag">Personal finance</span><h3>2027 Budget &amp; Goal Tracker</h3><p>Add one row per transaction and the dashboard updates income, spending, category budgets, and savings goals.</p>
+<ul class="includes"><li>Six sheets with an automatic dashboard</li><li>Budget vs actual for 11 categories</li><li>Savings goal and fixed-cost trackers</li><li>20 sample rows and an English guide</li></ul>
+<details><summary>Requirements and limits<span class="vh"> for 2027 Budget &amp; Goal Tracker</span></summary><p><b>You need:</b> Excel 2016+, Microsoft 365, or Google Sheets. No macros.</p><p><b>Good to know:</b> Sheet labels are in Korean and amounts use KRW. Personal or household license for one buyer.</p></details>
+<div class="price"><div><strong>$7</strong><span>Excel / Google Sheets</span></div><a class="btn buy" href="https://ykeuns.gumroad.com/l/2027-budget-goal-tracker">View product<span class="vh">: 2027 Budget &amp; Goal Tracker</span></a></div>
+</article>
+</div>
+<!-- products:end -->
 </section>
 
 <section id="principles">

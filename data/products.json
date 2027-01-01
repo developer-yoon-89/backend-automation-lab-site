@@ -1,0 +1,122 @@
+{
+  "checked": "2027-01-01",
+  "groups": [
+    {"id": "coding-agents", "title": "Coding-agent tools"},
+    {"id": "backend", "title": "Spring Boot & backend"},
+    {"id": "freelance", "title": "Freelance & finance"}
+  ],
+  "products": [
+    {
+      "group": "coding-agents", "name": "ctxslim Free", "tag": "Free · ctxslim", "kind": "Free scanner",
+      "url": "https://ykeuns.gumroad.com/l/ctxslim-free", "cover": "ctxslim-free", "price": 0,
+      "summary": "See how much your coding agent loads before every session. An offline scan returns a 0–100 waste score and aggregate totals.",
+      "includes": ["Always-loaded instruction token count", "MCP schema overhead estimate", "Counts of duplicated, over-long, and conflicting rules"],
+      "requires": "Node 18+. No npm dependencies, API key, or network calls.",
+      "note": "Aggregate results only. File-and-line findings and the patch are in Solo and Team. Token counts are estimates."
+    },
+    {
+      "group": "coding-agents", "name": "ctxslim Solo", "tag": "ctxslim · 1 developer", "kind": "Local CLI",
+      "url": "https://ykeuns.gumroad.com/l/ctxslim-solo", "cover": "ctxslim-solo", "price": 15,
+      "summary": "Find the instruction files that waste context, with file-and-line evidence, and get a git-ready patch that splits them.",
+      "includes": ["scan, patch, and report commands", "Before/After HTML report", "Lean CLAUDE.md starter and docs/rules templates", "Updates within 0.x"],
+      "requires": "Node 18+. Reads CLAUDE.md, AGENTS.md, Cursor rules, Copilot instructions, and MCP configuration.",
+      "note": "One developer, unlimited local repositories. Dry run by default. Does not edit .mcp.json."
+    },
+    {
+      "group": "coding-agents", "name": "ctxslim Team", "tag": "ctxslim · up to 10 developers", "kind": "Team license",
+      "url": "https://ykeuns.gumroad.com/l/ctxslim-team", "cover": "ctxslim-team", "price": 39,
+      "summary": "Everything in Solo, plus a CI gate that fails the build when a repository goes over your shared context budget.",
+      "includes": ["Everything in ctxslim Solo", "CI gate recipe using --fail-over", "Shared budget and pricing presets", "Org-wide audit script example"],
+      "requires": "Node 18+. Runs offline with no telemetry.",
+      "note": "One-time license for up to 10 developers. A local CLI, not a hosted dashboard."
+    },
+    {
+      "group": "coding-agents", "name": "Coding Agent Cost & Safety Audit", "tag": "Audit tool", "kind": "Local CLI",
+      "url": "https://ykeuns.gumroad.com/l/yugots", "cover": "coding-agent-audit-tool", "price": 29,
+      "summary": "Scan Claude Code, Codex, Cursor, and MCP configuration for risky permissions, exposed secrets, and token waste.",
+      "includes": ["Python command-line scanner", "Rule documentation and MCP permission checklist", "Risky sample repository with sample reports", "English and Korean README"],
+      "requires": "Python 3.10+. No third-party packages or network calls.",
+      "note": "Static pattern scanner; it cannot catch every secret and does not replace a security review. Never modifies scanned files."
+    },
+    {
+      "group": "coding-agents", "name": "Coding Agent Harness Setup Pack", "tag": "Setup pack", "kind": "ZIP download",
+      "url": "https://ykeuns.gumroad.com/l/paolql", "cover": "coding-agent-harness", "price": 15,
+      "summary": "A documented starting point for repeatable agent work: rules, agents, skills, hooks, and MCP notes to copy and adapt.",
+      "includes": ["7 coding rules", "5 agent definitions and 10 skills", "Hook templates and configuration examples", "Installation guide, with a Korean guide"],
+      "requires": "Your own Claude Code or Codex access. Cursor needs adapted file names and hook formats.",
+      "note": "Templates you apply yourself, not a hosted service or a finished MCP/RAG system."
+    },
+    {
+      "group": "coding-agents", "name": "Backend AI Coding Prompt Pack 60", "tag": "Prompt pack", "kind": "ZIP download",
+      "url": "https://ykeuns.gumroad.com/l/ivyewj", "cover": "ai-coding-prompt-pack-60", "price": 9,
+      "summary": "Sixty structured prompts for backend planning, review, testing, debugging, and security work in Java and Spring Boot.",
+      "includes": ["60 editable prompts grouped by backend task", "One consistent structure to paste into your tool"],
+      "requires": "Any AI coding assistant that accepts text prompts. No AI subscription or API key is included.",
+      "note": "Prompts do not guarantee correct code; review and test every change."
+    },
+    {
+      "group": "backend", "name": "Webhook & Idempotency Production Pack", "tag": "Spring Boot", "kind": "ZIP download",
+      "url": "https://ykeuns.gumroad.com/l/isrouk", "cover": "spring-boot-webhook-idempotency", "price": 12,
+      "summary": "Handle duplicate, retried, and out-of-order payment or order webhooks without designing every check from scratch.",
+      "includes": ["Receiving and signature verification checklists", "Event and idempotency-key schema examples", "Adaptable code snippets", "12-case test matrix and operations runbook"],
+      "requires": "A Spring Boot service and a relational database. Schema examples target PostgreSQL with JPA.",
+      "note": "Reference pack, not a runnable project. Does not guarantee exactly-once processing."
+    },
+    {
+      "group": "backend", "name": "Production Launch Checklist Pack", "tag": "Spring Boot", "kind": "ZIP download",
+      "url": "https://ykeuns.gumroad.com/l/xchqji", "cover": "spring-boot-launch-checklist", "price": 12,
+      "summary": "Work through security, database, observability, and rollback checks before a Spring Boot API's first production release.",
+      "includes": ["Security, database, and observability checklists", "Deployment, rollback, and incident checklists", "ADR, release plan, and runbook templates"],
+      "requires": "A Spring Boot service. Many items also apply to other backends with adaptation.",
+      "note": "Self-service checklists, not a security audit, penetration test, or code review."
+    },
+    {
+      "group": "backend", "name": "Spring Batch Recovery Kit — Free Sample", "tag": "Free sample", "kind": "ZIP download",
+      "url": "https://ykeuns.gumroad.com/l/spring-batch-recovery-kit-free-sample", "cover": "spring-batch-recovery-sample", "price": 0,
+      "summary": "Diagnose a failed or stuck Spring Batch job during an incident, before you change any job state.",
+      "includes": ["Eight read-only diagnostic SQL queries", "Decision table for failed job states", "Immediate action sequence and safe correction order"],
+      "requires": "Access to your Spring Batch job data. You run the queries yourself.",
+      "note": "Self-service sample; it does not include a review of your system."
+    },
+    {
+      "group": "backend", "name": "RAG Regression Evaluator — Free Sample", "tag": "Free sample", "kind": "ZIP download",
+      "url": "https://ykeuns.gumroad.com/l/rag-regression-evaluator-free-sample", "cover": "rag-regression-sample", "price": 0,
+      "summary": "Compare retrieval quality before and after a change, and see which questions got worse.",
+      "includes": ["Evaluator workflow for up to 50 of your questions", "Sample retrieval metrics and before/after comparison", "Failing-question list and sample report"],
+      "requires": "Your own RAG or retrieval system, or its outputs. No AI subscription or API key is included.",
+      "note": "Sample results do not predict results on your data."
+    },
+    {
+      "group": "backend", "name": "Spring Boot Upgrade Diagnosis", "tag": "Service", "kind": "1-week service", "service": true,
+      "url": "https://contra.com/s/YZYNZUYW-spring-boot-upgrade-diagnosis-and-fixed-price-migration-pr?r=backendautomationlab", "cover": "spring-boot-upgrade-diagnosis", "price": 150, "from": true,
+      "summary": "Know what blocks your Spring Boot upgrade, how hard it is, and what it should cost before you commit to the migration.",
+      "includes": ["Current and target version comparison", "Blocker counts by category", "Difficulty, suitability, and recommended price range"],
+      "requires": "Booked through Contra. Diagnosis starts at $150; an implementation pull request starts at $700.",
+      "note": "Excludes production access, deployment, incident response, and on-call work."
+    },
+    {
+      "group": "freelance", "name": "Client Workflow Template Pack", "tag": "Freelance", "kind": "ZIP download",
+      "url": "https://ykeuns.gumroad.com/l/grjokm", "cover": "client-workflow-templates", "price": 12,
+      "summary": "Ready-to-edit messages and documents for freelance developers, from first proposal to final payment.",
+      "includes": ["Proposal and scope templates", "Status update and change request templates", "Delivery and payment follow-up templates", "Checklists for each project stage"],
+      "requires": "An app that can edit text files.",
+      "note": "Not a contract or legal advice. Review terms for your country and situation."
+    },
+    {
+      "group": "freelance", "name": "Freelancer Income Expense Tracker", "tag": "Freelance", "kind": "Excel workbook",
+      "url": "https://ykeuns.gumroad.com/l/yjrwn", "cover": "freelancer-auto-ledger", "price": 7,
+      "summary": "Log freelance income and expenses in one workbook and let the totals fill in automatically.",
+      "includes": ["Blank six-sheet workbook", "Sample workbook", "README and license"],
+      "requires": "Microsoft Excel, or another spreadsheet app that supports .xlsx formulas.",
+      "note": "Not accounting software or tax advice. No bank connection or automatic import."
+    },
+    {
+      "group": "freelance", "name": "2027 Budget & Goal Tracker", "tag": "Personal finance", "kind": "Excel / Google Sheets",
+      "url": "https://ykeuns.gumroad.com/l/2027-budget-goal-tracker", "cover": "budget-goal-tracker-2027", "price": 7,
+      "summary": "Add one row per transaction and the dashboard updates income, spending, category budgets, and savings goals.",
+      "includes": ["Six sheets with an automatic dashboard", "Budget vs actual for 11 categories", "Savings goal and fixed-cost trackers", "20 sample rows and an English guide"],
+      "requires": "Excel 2016+, Microsoft 365, or Google Sheets. No macros.",
+      "note": "Sheet labels are in Korean and amounts use KRW. Personal or household license for one buyer."
+    }
+  ]
+}
