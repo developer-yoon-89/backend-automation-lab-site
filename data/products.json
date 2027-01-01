@@ -41,10 +41,10 @@
     {
       "group": "coding-agents", "name": "Coding Agent Harness Setup Pack", "tag": "Setup pack", "kind": "ZIP download",
       "url": "https://ykeuns.gumroad.com/l/paolql", "cover": "coding-agent-harness", "price": 15,
-      "summary": "A documented starting point for repeatable agent work: rules, agents, skills, hooks, and MCP notes to copy and adapt.",
-      "includes": ["7 coding rules", "5 agent definitions and 10 skills", "Hook templates and configuration examples", "Installation guide, with a Korean guide"],
-      "requires": "Your own Claude Code or Codex access. Cursor needs adapted file names and hook formats.",
-      "note": "Templates you apply yourself, not a hosted service or a finished MCP/RAG system."
+      "summary": "Rules, role agents, skills, and guard hooks to copy into your coding agent. Made for Claude Code, with wiring examples for Codex.",
+      "includes": ["1 global rule file and 6 detail rule files", "5 role agents and 10 skills", "Guard hooks for destructive commands and secret files", "MCP call helper and local keyword search", "Install, uninstall, and restore scripts"],
+      "requires": "bash, python3, and your own Claude Code or Codex access. Guides are in English, with a main guide in Korean.",
+      "note": "Version 1.2.0. You turn the hooks on yourself. The guards are a short deny list, not a sandbox. Codex wiring was tested with simulated model replies only."
     },
     {
       "group": "coding-agents", "name": "Backend AI Coding Prompt Pack 60", "tag": "Prompt pack", "kind": "ZIP download",
