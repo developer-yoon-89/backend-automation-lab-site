@@ -79,6 +79,14 @@
       "note": "Self-service checklists, not a security audit, penetration test, or code review."
     },
     {
+      "group": "backend", "name": "Spring Boot Production Bundle", "tag": "Bundle · save $5", "kind": "2 downloads",
+      "url": "https://ykeuns.gumroad.com/l/ypqpsg", "cover": "spring-boot-production-bundle", "price": 19,
+      "summary": "Prepare a Spring Boot API for production and handle duplicate, retried, and out-of-order webhooks, with two packs for less than buying them separately.",
+      "includes": ["Production Launch Checklist Pack ($12 on its own)", "Webhook & Idempotency Production Pack ($12 on its own)"],
+      "requires": "A Spring Boot service and a relational database. Schema examples target PostgreSQL with JPA.",
+      "note": "Self-service reference packs, not a security audit, code review, or runnable project. Does not guarantee exactly-once processing."
+    },
+    {
       "group": "backend", "name": "Spring Batch Recovery Kit — Free Sample", "tag": "Free sample", "kind": "ZIP download",
       "url": "https://ykeuns.gumroad.com/l/spring-batch-recovery-kit-free-sample", "cover": "spring-batch-recovery-sample", "price": 0,
       "summary": "Diagnose a failed or stuck Spring Batch job during an incident, before you change any job state.",
