@@ -55,6 +55,14 @@
       "note": "Prompts do not guarantee correct code; review and test every change."
     },
     {
+      "group": "coding-agents", "name": "Coding Agent Starter Bundle", "tag": "Bundle · save $6", "kind": "2 downloads",
+      "url": "https://ykeuns.gumroad.com/l/iowff", "cover": "coding-agent-starter-bundle", "price": 24,
+      "summary": "Cut the context your coding agent wastes and set up a repeatable harness, with two products for less than buying them separately.",
+      "includes": ["ctxslim Solo ($15 on its own)", "Coding Agent Harness Setup Pack ($15 on its own)"],
+      "requires": "Node 18+ for ctxslim, and your own Claude Code or Codex access for the setup pack.",
+      "note": "The limits of each product apply. No setup service or human review is included."
+    },
+    {
       "group": "backend", "name": "Webhook & Idempotency Production Pack", "tag": "Spring Boot", "kind": "ZIP download",
       "url": "https://ykeuns.gumroad.com/l/isrouk", "cover": "spring-boot-webhook-idempotency", "price": 12,
       "summary": "Handle duplicate, retried, and out-of-order payment or order webhooks without designing every check from scratch.",
@@ -117,6 +125,14 @@
       "includes": ["Six sheets with an automatic dashboard", "Budget vs actual for 11 categories", "Savings goal and fixed-cost trackers", "20 sample rows and an English guide"],
       "requires": "Excel 2016+, Microsoft 365, or Google Sheets. No macros.",
       "note": "Sheet labels are in Korean and amounts use KRW. Personal or household license for one buyer."
+    },
+    {
+      "group": "freelance", "name": "Freelancer Money Starter Bundle", "tag": "Bundle · save $2", "kind": "2 downloads",
+      "url": "https://ykeuns.gumroad.com/l/cbawa", "cover": "freelancer-money-starter-bundle", "price": 12,
+      "summary": "Track freelance income and expenses in one workbook and your household budget and savings goals in another.",
+      "includes": ["Freelancer Income Expense Tracker ($7 on its own)", "2027 Budget & Goal Tracker ($7 on its own)"],
+      "requires": "Excel 2016+ or Microsoft 365. The budget tracker also supports Google Sheets.",
+      "note": "The budget tracker has Korean sheet labels and KRW amounts. Not tax advice or bookkeeping."
     }
   ]
 }
