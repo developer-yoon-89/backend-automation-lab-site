@@ -1,5 +1,5 @@
 {
-  "checked": "2027-01-01",
+  "checked": "2027-01-02",
   "groups": [
     {"id": "coding-agents", "title": "Coding-agent tools"},
     {"id": "backend", "title": "Spring Boot & backend"},
@@ -135,8 +135,8 @@
       "note": "Sheet labels are in Korean and amounts use KRW. Personal or household license for one buyer."
     },
     {
-      "group": "freelance", "name": "Freelancer Money Starter Bundle", "tag": "Bundle · save $2", "kind": "2 downloads",
-      "url": "https://ykeuns.gumroad.com/l/cbawa", "cover": "freelancer-money-starter-bundle", "price": 12,
+      "group": "freelance", "name": "Freelancer Money Starter Bundle", "tag": "Bundle · save $5", "kind": "2 downloads",
+      "url": "https://ykeuns.gumroad.com/l/cbawa", "cover": "freelancer-money-starter-bundle", "price": 9,
       "summary": "Track freelance income and expenses in one workbook and your household budget and savings goals in another.",
       "includes": ["Freelancer Income Expense Tracker ($7 on its own)", "2027 Budget & Goal Tracker ($7 on its own)"],
       "requires": "Excel 2016+ or Microsoft 365. The budget tracker also supports Google Sheets.",
